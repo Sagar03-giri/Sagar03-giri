@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Shivsagar Giri
 
-<!--
-**Sagar03-giri/Sagar03-giri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Backend Developer
 
-Here are some ideas to get you started:
+I am a Java Backend Developer focused on building backend applications using Java, Spring Boot, Hibernate and MySQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy solving programming problems, learning backend technologies and developing practical applications.
+
+## Technical Skills
+
+- **Programming Language:** Java
+- **Backend:** Spring Boot, Spring MVC, Servlets, JDBC
+- **ORM:** Hibernate, Spring Data JPA
+- **Database:** MySQL, PostgreSQL
+- **Build Tool:** Maven
+- **Frontend:** HTML, CSS, JavaScript
+- **Core Concepts:** OOP, Collections Framework, Exception Handling, DSA
+
+## Featured Project
+
+### Employee Management System
+
+A full-stack employee management application built using Java, Spring Boot and MySQL.
+
+- Employee and Department Management
+- Authentication and Role-Based Access
+- Attendance Management
+- Leave Management
+- Spring Data JPA and Hibernate integration
+
+**[View Project on GitHub](https://github.com/Sagar03-giri/employee-management-system)**
+
+## Connect With Me
+
+- **GitHub:** [Sagar03-giri](https://github.com/Sagar03-giri)
+
+---
+
+*Always learning, building and improving.*
