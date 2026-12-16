@@ -19,7 +19,6 @@ Java Full Stack & Backend Developer focused on building role-based web applicati
 - 🔹 Relational Database Schema Design & SQL Query Optimization
 - 🔹 Automated Receipt Generation & Print-Ready UI Layouts
 - 🔹 Data Structures, Algorithms & Core OOP Implementations in Java
-- 🔹 Python & Data Analytics Workflows (FastAPI, Streamlit, Pandas, Power BI)
 
 ---
 
@@ -30,8 +29,6 @@ Java Full Stack & Backend Developer focused on building role-based web applicati
 **Frontend:** HTML5, CSS3, JavaScript, Print Media Queries
 
 **Database:** MySQL, SQL
-
-**Python & Data:** Python, FastAPI, Streamlit, NumPy, Pandas, scikit-learn, Power BI
 
 **Servers & Tools:** Apache Tomcat 9.0, Eclipse IDE, VS Code, MySQL Workbench, Git, GitHub
 
