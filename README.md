@@ -1,39 +1,19 @@
 # Hi, I'm Shivsagar Giri
 
-### Java Backend Developer
+**Java Full Stack & Backend Developer** | **B.Tech CSE (AI)**  
+Building role-based web applications, database-driven systems, and clean backend workflows.
 
-I am a Java Backend Developer focused on building backend applications using Java, Spring Boot, Hibernate and MySQL.
+### Technical Skills
+- **Core & Web:** Java, Servlets, JSP, JDBC, HTML5, CSS3, JavaScript
+- **Database & Tools:** MySQL, SQL, Apache Tomcat 9.0, Eclipse IDE, VS Code, Git & GitHub
+- **Also Working With:** Python, FastAPI, Streamlit, NumPy, Pandas, Power BI, Spring / Spring Boot
 
-I enjoy solving programming problems, learning backend technologies and developing practical applications.
+### Featured Projects
+- **Student Management System (Case Study)** — Role-based Java EE web app (Servlets, JSP, JDBC, MySQL) using MVC + DAO architecture, attendance/marks tracking, and UUID-based printable fee receipts.  
+  [View Case Study](https://github.com/Sagar03-giri/student-management-system-case-study)
+- **Employee Management System** — Employee and department management application built with Java and MySQL.  
+  [View Repository](https://github.com/Sagar03-giri/employee-management-system)
 
-## Technical Skills
-
-- **Programming Language:** Java
-- **Backend:** Spring Boot, Spring MVC, Servlets, JDBC
-- **ORM:** Hibernate, Spring Data JPA
-- **Database:** MySQL, PostgreSQL
-- **Build Tool:** Maven
-- **Frontend:** HTML, CSS, JavaScript
-- **Core Concepts:** OOP, Collections Framework, Exception Handling, DSA
-
-## Featured Project
-
-### Employee Management System
-
-A full-stack employee management application built using Java, Spring Boot and MySQL.
-
-- Employee and Department Management
-- Authentication and Role-Based Access
-- Attendance Management
-- Leave Management
-- Spring Data JPA and Hibernate integration
-
-**[View Project on GitHub](https://github.com/Sagar03-giri/employee-management-system)**
-
-## Connect With Me
-
+### Connect With Me
 - **GitHub:** [Sagar03-giri](https://github.com/Sagar03-giri)
-
----
-
-*Always learning, building and improving.*
+- **LinkedIn:** Add your LinkedIn URL here
