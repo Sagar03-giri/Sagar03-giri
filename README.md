@@ -16,4 +16,4 @@ Building role-based web applications, database-driven systems, and clean backend
 
 ### Connect With Me
 - **GitHub:** [Sagar03-giri](https://github.com/Sagar03-giri)
-- **LinkedIn:** Add your LinkedIn URL here
+- **LinkedIn:** [LinkedIn URL](www.linkedin.com/in/shivsagar-giri-9b410931a)
